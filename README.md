@@ -37,16 +37,17 @@ Las capturas son de la empresa de ejemplo **«Hornero Distribuidora»**: todos l
 - Entra con un enlace personal desde el navegador del celular. Si lo pierde, desde el panel se le genera uno nuevo y el anterior deja de funcionar.
 - Carga el parte tocando opciones, con el monto en pesos o, si hace falta, en dólares, y si prefiere, con un audio.
 - Corrige o completa su parte dentro del plazo que defina la empresa.
-- Ve su cartera, el historial de cada cliente y sus próximos pasos.
+- Ve su cartera, el historial de cada cliente y sus próximos pasos, y marca cada próximo paso como hecho cuando lo cumple. Su lista muestra primero lo pendiente y después los clientes que hace más tiempo no visita.
 - Recibe las novedades del mes en la misma app y, si la empresa quiere, las reenvía a sus clientes por WhatsApp con la imagen y el texto.
-- Tiene su propia ayuda dentro de la app.
+- Tiene su propia ayuda dentro de la app. Si usa una IA como ChatGPT, Gemini o Claude, con un toque copia la guía y le consulta sus dudas.
 
 **Para la empresa**
 - Panel con los partes, la cobertura por vendedor y por zona, y la descarga de todos los partes a Excel.
+- Quién quedó sin visitar: la cartera se ordena por el contacto más antiguo o por los menos contactados, también filtrando por vendedor.
 - La cartera es de la empresa: cada cliente se asigna a uno o varios vendedores, se carga y actualiza desde una planilla, y los contactos nuevos entran solo con su visto bueno.
 - Si un vendedor se va, se lo da de baja sin perder sus partes.
 - Puede anular un parte con un motivo: deja de contar en los números, pero no se borra.
-- Las preguntas del parte, las líneas de producto, las zonas y las monedas se configuran para cada empresa.
+- Las preguntas del parte, las líneas de producto, las zonas y las monedas se configuran para cada empresa, y las líneas de producto las actualiza la empresa desde el panel cuando cambia su oferta.
 
 **Límite declarado:** necesita conexión para guardar el parte.
 
