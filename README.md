@@ -52,7 +52,7 @@ Las capturas son de la empresa de ejemplo **«Hornero Distribuidora»**: todos l
 
 ## Para quién es
 
-Distribuidoras de material eléctrico e iluminación, repuestos e insumos industriales, mayoristas que visitan comercios y agencias de representación con varias marcas.
+Para cualquier organización comercial con vendedores, viajantes o representantes que visitan a sus clientes: distribuidoras y mayoristas, fabricantes con fuerza de ventas propia y agencias y representantes con varias marcas. Las preguntas del parte, las líneas de producto, las zonas y las monedas se configuran para cada empresa, así que se adapta a cada rubro.
 
 ## Cómo está pensado
 
@@ -69,7 +69,7 @@ Distribuidoras de material eléctrico e iluminación, repuestos e insumos indust
 
 ## In English
 
-**Report-AR** is a mobile-first web app for companies whose sales reps visit a portfolio of clients. Each rep logs a visit from their phone in under two minutes, branded with their own company, with no install and no passwords. The company sees everything in a dashboard: daily reports, portfolio coverage by rep and by area, new contacts to validate and Excel export. This public repository is a showcase with a fictitious sample company; the application code, client configuration and data are not published here. Built by [Lumnek](https://lumnek.de).
+**Report-AR** is a mobile-first web app for any sales organization whose reps or traveling salespeople visit their clients, in any industry. Each rep logs a visit from their phone in under two minutes, branded with their own company, with no install and no passwords. The company sees everything in a dashboard: daily reports, portfolio coverage by rep and by area, new contacts to validate and Excel export. This public repository is a showcase with a fictitious sample company; the application code, client configuration and data are not published here. Built by [Lumnek](https://lumnek.de).
 
 ## Licencia
 
