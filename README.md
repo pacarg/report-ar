@@ -11,6 +11,8 @@ Cada vendedor registra su visita desde el celular en menos de dos minutos, con l
 
 🌐 **[report-ar.com](https://www.report-ar.com/)** · 📊 [Excel o CRM para vendedores en la calle](https://www.report-ar.com/excel-o-crm-para-vendedores/) · ✉️ hola@report-ar.com
 
+▶️ **[Probá la demo](https://www.report-ar.com/para/demo/)**: entrás como vendedor o como administrador, sin registrarte. Tenés tu propia copia con datos ficticios, que se borra sola a las 24 horas.
+
 Este repositorio público es una **vitrina**: explica el producto y muestra cómo se ve, con una empresa de ejemplo. El código de la aplicación, la configuración de cada empresa, los datos y la infraestructura **no se publican aquí**.
 
 ## Cómo se ve
@@ -70,7 +72,7 @@ Para cualquier organización comercial con vendedores, viajantes o representante
 
 ## In English
 
-**Report-AR** is a mobile-first web app for any sales organization whose reps or traveling salespeople visit their clients, in any industry. Each rep logs a visit from their phone in under two minutes, branded with their own company, with no install and no passwords. The company sees everything in a dashboard: daily reports, portfolio coverage by rep and by area, new contacts to validate and Excel export. This public repository is a showcase with a fictitious sample company; the application code, client configuration and data are not published here. Built by [Lumnek](https://lumnek.de).
+**Report-AR** is a mobile-first web app for any sales organization whose reps or traveling salespeople visit their clients, in any industry. Each rep logs a visit from their phone in under two minutes, branded with their own company, with no install and no passwords. The company sees everything in a dashboard: daily reports, portfolio coverage by rep and by area, new contacts to validate and Excel export. You can [try the demo](https://www.report-ar.com/para/demo/) as a rep or as an administrator, without signing up (in Spanish; each visitor gets a private copy with fictitious data that is deleted after 24 hours). This public repository is a showcase with a fictitious sample company; the application code, client configuration and data are not published here. Built by [Lumnek](https://lumnek.de).
 
 ## Licencia
 
